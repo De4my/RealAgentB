@@ -1,0 +1,6 @@
+Setup for FastAPI backend:
+1.python -m venv fastapi-env
+2.fastapi-enc\Scripst\activate
+3.pip install fastapi uvicorn
+4.cd backend
+5. uvicorn main:app --reload
