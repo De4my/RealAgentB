@@ -3,4 +3,4 @@ Setup for FastAPI backend:
 2.fastapi-env\Scripts\activate
 3.pip install fastapi uvicorn
 4.cd backend
-5. uvicorn main:app --reload
+5. uvicorn main2:app --reload
